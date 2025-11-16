@@ -1,0 +1,156 @@
+body {background-color: #87CEFA;}
+nav {
+    height: 25px;
+    background-color: #4682B4;
+    padding: 10px;
+}
+ 
+    
+
+main {
+    height: 170px;
+    background-color: #FFFFFF;
+    margin: 20px 10px 10px 10px;
+    border: 2px solid #00BFFF; 
+    border-radius: 5px; 
+    padding: 10px;
+    color: #6A5ACD;
+    }
+article{
+    height: 420px;
+    background-color: #FFFFFF;
+    margin: 10px 10px 10px 10px;
+    border: 2px solid #00BFFF; 
+    border-radius: 5px;
+    padding: 10px;
+    color: #6A5ACD;
+}
+section{
+    height: 1700px;
+    background-color: #FFFFFF;
+    margin: 10px 10px 10px 10px;
+    border: 2px solid #00BFFF; 
+    border-radius: 5px;
+    padding: 10px;
+    color: #6A5ACD;
+    
+}
+div{
+    height: 660px;
+    background-color: #FFFFFF;
+    margin: 10px 10px 10px 10px;
+    border: 2px solid #00BFFF;
+    border-radius: 5px;
+    padding: 10px; 
+    color: #6A5ACD;
+}
+footer{
+    height: 200px;
+    background-color: #FFFFFF;
+    margin: 10px 10px 30px 10px;
+    border: 2px solid #00BFFF; 
+    border-radius: 5px;
+    padding: 10px;
+    color: #6A5ACD;
+}
+
+#Nash_proect {
+    font-size: 25px;
+    font-family: 'Times New Roman';
+    font-weight: 5px; 
+    text-align: left; 
+    text-decoration: #FF00FF;
+    color: #6A5ACD; 
+}
+table { border-collapse: collapse; } table, th, td { border: 1px solid black; }
+input{width: 535px;}
+select{width: 542px;}
+textarea{width: 542px;}
+
+#submit1{
+    width: 150px;
+    height: 30px;
+    background-color: #66CDAA;
+    color: #FFFFFF;
+    bottom: 2px;
+    border-radius: 5px;
+    transition: 1s;
+}
+
+#submit1:hover{
+    background-color: #FF00FF;
+    border-radius: 10px;
+    width: 160px;
+    height: 40px;
+    transition: 1s;
+    cursor: pointer;
+}
+
+#submit1:active{
+    background-color: brown;
+    border-radius: 20px;
+    cursor: pointer;
+
+}
+
+#button1{
+    width: 150px;
+    height: 30px;
+    background-color: #66CDAA;
+    color: #FFFFFF;
+    bottom: 2px;
+    border-radius: 5px;
+    transition: 1s;
+}
+#button1:hover{
+    background-color: #FF00FF;
+    border-radius: 10px;
+    width: 160px;
+    height: 40px;
+    transition: 1s;
+    cursor: pointer;
+}
+#button1:active{
+    background-color: brown;
+    border-radius: 20px;
+    cursor: pointer;
+}
+a:link{
+    color: #8B4513;
+
+}
+a:visited{
+    color: #FF00FF;
+
+}
+a:active{
+    color: #66CDAA;
+    cursor: pointer;
+
+}
+
+#radio1{margin: 10px 110px 10px 110px}
+#radio2{margin: 10px 120px 10px 120px}
+#radio3{margin: 10px 40px 10px 40px}
+#radio4{margin: 10px 100px 10px 100px}
+#radio5{margin: 10px 95px 10px 95px}
+
+
+#goroda_rossii{height: 20px;
+    background-color: #4682B4;
+    padding: 10px;
+color: #FFFFFF;
+text-align: center;}
+
+#telefon{color: #1E90FF;
+text-decoration: underline;}
+#pochta{color: #1E90FF;
+text-decoration: underline;}
+p{color: #000000;}
+#blek{color: #000000;}
+table{color: #000000;}
+label{color: #000000;}
+span{color: #000000;}
+ul{color: #000000;}
+
+
